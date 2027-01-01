@@ -56,7 +56,7 @@ Names, URLs and crypto wallets work as well.
 
 - It sees selected text, a link or an image only when you choose its item in the right-click menu. It runs no script in the pages you visit.
 - Your lead is not sent to OSINTtools.io. A tool's site receives it when you open that tool.
-- There are no analytics in it. Once a day it downloads the public list of tools, the same file for everyone.
+- There are no analytics in it. Once a day it downloads the public list of tools, the same file for everyone. We count those downloads by day and store, as a number only.
 - In Chrome it asks for no website. Its permissions are `contextMenus`, `activeTab`, `sidePanel` and `storage`.
 
 Comparing extensions? See [what 22 OSINT browser extensions are allowed to see](https://osinttools.io/guides/osint-browser-extension-permissions/) and the [list of OSINT browser extensions](https://osinttools.io/tools/browser-extensions/).
