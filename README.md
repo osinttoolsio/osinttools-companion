@@ -71,6 +71,21 @@ Comparing extensions? See [what 22 OSINT browser extensions are allowed to see](
 
 **Something does not work.** Open an issue here, or write to support@osinttools.io. Do not put real people's details in an issue.
 
+## More from OSINTverse
+
+OSINTverse makes this extension and runs the directory. These are its own projects, for the steps around a lookup:
+
+| To do this | Project | Cost |
+| --- | --- | --- |
+| Search one email, username, phone number or domain across many data sources | [SearchIn](https://osintverse.com/searchin) | Paid |
+| Draw how people, accounts and domains connect, with a team | [GraphIn link analysis](https://osintverse.com/graphin) | Paid |
+| Install and run open-source OSINT tools on Windows, macOS and Linux | [otinstaller](https://otinstaller.com/) | Free |
+| Run Sherlock, Maigret and Holehe in the browser, with no account | [Free OSINT tools online](https://osintverse.com/free/tools) | Free |
+| Work out the email addresses a person most likely uses | [EmailGuesser](https://osintverse.com/emailguesser) | Free, open source |
+| Scan a domain's attack surface | [Spiderfootplus](https://spiderfootplus.com/) | Free, open source |
+| Run OSINT lookups from Claude, ChatGPT or Cursor | [OSINTverse MCP](https://osintverse.com/agents) | Paid lookups |
+| Read investigations and techniques by practitioners | [OSINTblogs](https://osintblogs.com/) | Free |
+
 ## Who makes it
 
 [OSINTverse](https://osintverse.com/), which also runs the OSINTtools.io directory. The tools it lists are run by other people and have their own terms and privacy policies. Use them lawfully: laws on looking up people differ by country.
