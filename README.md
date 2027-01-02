@@ -81,7 +81,6 @@ OSINTverse makes this extension and runs the directory. These are its own projec
 | Draw how people, accounts and domains connect, with a team | [GraphIn link analysis](https://osintverse.com/graphin) | Paid |
 | Install and run open-source OSINT tools on Windows, macOS and Linux | [otinstaller](https://otinstaller.com/) | Free |
 | Read investigations and techniques by practitioners | [OSINTblogs](https://osintblogs.com/) | Free |
-| Run Sherlock, Maigret and Holehe in the browser, with no account | [Free OSINT tools online](https://osintverse.com/free/tools) | Free |
 | Work out the email addresses a person most likely uses | [EmailGuesser](https://osintverse.com/emailguesser) | Free, open source |
 | Scan a domain's attack surface | [Spiderfootplus](https://spiderfootplus.com/) | Free, open source |
 | Run OSINT lookups from Claude, ChatGPT or Cursor | [OSINTverse MCP](https://osintverse.com/agents) | Paid lookups |
