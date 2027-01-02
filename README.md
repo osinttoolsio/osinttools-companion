@@ -2,7 +2,7 @@
 
 Select an email address, phone number, username, domain or IP address on any web page, right-click it, and see which OSINT tools take it. Free, no account, and your lead is not sent to us.
 
-**[Install it from the Chrome Web Store](https://chromewebstore.google.com/detail/fpjbkojgnkihbclkipeolmlookgpngcb?utm_source=github&utm_medium=readme&utm_campaign=extension)** · [How it works](https://osinttools.io/extension/) · [Privacy](https://osinttools.io/privacy/)
+**[Install it from the Chrome Web Store](https://chromewebstore.google.com/detail/fpjbkojgnkihbclkipeolmlookgpngcb?utm_source=github&utm_medium=readme&utm_campaign=extension)** · **[Install it from Firefox Add-ons](https://addons.mozilla.org/firefox/addon/osinttools-io/?utm_source=github&utm_medium=readme&utm_campaign=extension)** · [How it works](https://osinttools.io/extension/) · [Privacy](https://osinttools.io/privacy/)
 
 ![A web page with jane@example.com selected and the extension's right-click item. Beside it, the panel lists Have I Been Pwned, Epieos and Holehe, each with its price and who gets the lead.](images/page-and-panel.webp)
 
@@ -16,14 +16,17 @@ An investigation often starts with one detail on a page. The extension matches t
 - **Writes web searches** for the lead, ready to open in each search engine.
 - **Finds the leads in a paragraph**, also when they are written like `hxxps://` and `example[.]com`.
 
-It finds and opens tools. It does not do the lookups itself.
+- **Finds the leads on a page**, when you ask for it, and reads file hashes, CVE IDs and AS numbers too.
+- **Searches with a picture itself**: a file, a pasted picture or a part of the page you capture.
+
+It finds and opens tools. It does not do the lookups itself, with one exception you switch on: with your own API key for urlscan.io or VirusTotal it can send a URL or a domain there for a scan, each time after you confirm it.
 
 ## Browsers
 
 | Browser | Where to get it |
 | --- | --- |
 | Chrome, Edge, Brave, Opera, Vivaldi | [Chrome Web Store](https://chromewebstore.google.com/detail/fpjbkojgnkihbclkipeolmlookgpngcb?utm_source=github&utm_medium=readme&utm_campaign=extension) |
-| Firefox | Waiting for Mozilla's review |
+| Firefox 142 or later | [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/osinttools-io/?utm_source=github&utm_medium=readme&utm_campaign=extension) |
 
 It works on computers, not on phones. The panel is in English, German, Spanish, French, Russian and Chinese.
 
@@ -33,7 +36,7 @@ It works on computers, not on phones. The panel is in English, German, Spanish, 
 2. Right-click it and choose "OSINTtools.io: tools for …".
 3. Read the row, then press **Open**, or **Copy and open**.
 
-You can also press the toolbar button or `Alt+Shift+O` and type or paste a lead, or type `osint`, a space and the lead in the address bar.
+You can also press the toolbar button or `Alt+Shift+O` with text selected, or type or paste a lead there, or type `osint`, a space and the lead in the address bar.
 
 ## What you can look up
 
@@ -54,10 +57,10 @@ Names, URLs and crypto wallets work as well.
 
 ## Privacy
 
-- It sees selected text, a link or an image only when you choose its item in the right-click menu. It runs no script in the pages you visit.
-- Your lead is not sent to OSINTtools.io. A tool's site receives it when you open that tool.
+- It sees selected text, a link or an image only when you choose its item in the right-click menu, or press its button or keys. It reads the text of a page, or captures the tab, only when you ask for that. It does nothing in a page until you press something.
+- Your lead is not sent to OSINTtools.io. A tool's site receives it when you open that tool, an image search engine gets a picture when you press its button, and a scan service gets an address when you confirm a scan.
 - There are no analytics in it. Once a day it downloads the public list of tools, the same file for everyone. We count those downloads by day and store, as a number only.
-- In Chrome it asks for no website. Its permissions are `contextMenus`, `activeTab`, `sidePanel` and `storage`.
+- In Chrome it asks for no website when you install it. Its permissions are `contextMenus`, `activeTab`, `scripting`, `sidePanel` and `storage`. The browser asks you to allow urlscan.io or www.virustotal.com only when you add your own API key for it.
 
 Comparing extensions? See [what 22 OSINT browser extensions are allowed to see](https://osinttools.io/guides/osint-browser-extension-permissions/) and the [list of OSINT browser extensions](https://osinttools.io/tools/browser-extensions/).
 
@@ -65,7 +68,7 @@ Comparing extensions? See [what 22 OSINT browser extensions are allowed to see](
 
 **Is it free?** Yes. Some of the tools it lists are paid, and their rows say so.
 
-**Do I need an API key?** No. Tools open on their own sites.
+**Do I need an API key?** No. Tools open on their own sites. A key is needed only for scans, which are off until you add your own.
 
 **Is the source code here?** No. This repository describes the extension and takes problem reports.
 
